@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-06T22:01:00+04:00">
+  <shop>
+    <categories>
+      <category id="1">Шины</category>
+    </categories>
+    <offers>
+      <offer id="ce9159cc133a0110">
+        <name>13 155/70 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="dfcaf821b4f7c665">
+        <name>13 175/70 Кама</name>
+        <vendor>Кама</vendor>
+        <price>2700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e184f2135ba77346">
+        <name>14 175/65 sx3</name>
+        <vendor>SX3</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b081bd1b2d5f05a1">
+        <name>14 175/65 барс</name>
+        <vendor>Барс</vendor>
+        <price>2750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2b4d14c6bd5eb2b5">
+        <name>14 175/65 грант</name>
+        <vendor>Грант</vendor>
+        <price>2900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2a275b4750dc5d6b">
+        <name>14 175/65 пирелли</name>
+        <vendor>Pirelli</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2597d66ddc946edd">
+        <name>14 175/65 повертрэк</name>
+        <vendor>Powertrac</vendor>
+        <price>2750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="acf81a5df1f6477f">
+        <name>14 175/65 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="26331f9d05b65b2a">
+        <name>14 175/65 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>3300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b6019e82aa4fdb6f">
+        <name>14 175/65 формула</name>
+        <vendor>Formula</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ff49352afcccd584">
+        <name>14 185/60 sx3</name>
+        <vendor>SX3</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="79a8c4b063104a48">
+        <name>14 185/60 Барс</name>
+        <vendor>Барс</vendor>
+        <price>3000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a23cfc585e449e88">
+        <name>14 185/60 Пирелли п1</name>
+        <vendor>Pirelli</vendor>
+        <price>4600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="6703a43d8cc0e98e">
+        <name>14 185/60 грант</name>
+        <vendor>Грант</vendor>
+        <price>2900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="7cbe5a5a1ed59bf4">
+        <name>14 185/60 компасал</name>
+        <vendor>Compasal</vendor>
+        <price>2750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0179c923cbdf2ead">
+        <name>14 185/60 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e1018924dc654290">
+        <name>14 185/60 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="6b77918dd48d5dc3">
+        <name>14 185/60 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="8be180971c2f2953">
+        <name>14 185/60 формула</name>
+        <vendor>Formula</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="8f100f63bb73da48">
+        <name>14 185/60 хенкук</name>
+        <vendor>Hankook</vendor>
+        <price>4900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="5b6426f244557913">
+        <name>14 185/65 sx3</name>
+        <vendor>SX3</vendor>
+        <price>4200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="3886fffa8afee13a">
+        <name>14 185/65 Кама</name>
+        <vendor>Кама</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="7d0bb150f86144f3">
+        <name>14 185/65 барс</name>
+        <vendor>Барс</vendor>
+        <price>3000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="1016bf24ffc4c5ee">
+        <name>14 185/65 екогама</name>
+        <vendor>Yokohama</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="5d6d0eaddc5b125f">
+        <name>14 185/65 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="82b129fe93919053">
+        <name>14 185/65 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="4b1aecb4a9982418">
+        <name>14 185/65 формула</name>
+        <vendor>Formula</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e31a81eb79f0c2f7">
+        <name>14 185/65 фортуна</name>
+        <vendor>Fortuna</vendor>
+        <price>3150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="91fa19f5baeae718">
+        <name>14 185/70 sx3</name>
+        <vendor>SX3</vendor>
+        <price>4450</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="7ffd09db29f43c80">
+        <name>14 185/70 Кама</name>
+        <vendor>Кама</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="4d1a2ffd90ae2a7a">
+        <name>14 185/70 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>3850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="995eced73d680d1b">
+        <name>15 185/55 барс</name>
+        <vendor>Барс</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="db3579da3430a505">
+        <name>15 185/55 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="d9d1c2167b0744e7">
+        <name>15 185/55 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>3850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="edfaf842cdfdf9b6">
+        <name>15 185/60 барс</name>
+        <vendor>Барс</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="174217b71eca373a">
+        <name>15 185/60 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="57b9e32118425fc0">
+        <name>15 185/60 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="713a38b9b956bb16">
+        <name>15 185/60 фортуна (Китай)</name>
+        <vendor>Fortuna</vendor>
+        <price>3650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a045b96051546b05">
+        <name>15 185/65 sx3</name>
+        <vendor>SX3</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e0e241358922f50b">
+        <name>15 185/65 Барс солярис</name>
+        <vendor>Барс</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="6bab90ec6bfb656e">
+        <name>15 185/65 Пирелли п1</name>
+        <vendor>Pirelli</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="5b6ca213d916eaad">
+        <name>15 185/65 Фортуна</name>
+        <vendor>Fortuna</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c093b5ac2859d126">
+        <name>15 185/65 екагама</name>
+        <vendor>Yokohama</vendor>
+        <price>4950</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="d49bde636f717f95">
+        <name>15 185/65 повертрэк</name>
+        <vendor>Powertrac</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0075eaeaba01937c">
+        <name>15 185/65 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="d4446ad0e2d03e4b">
+        <name>15 185/65 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>3250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e55f6b7465a4ef01">
+        <name>15 185/65 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="84b2826bfb1f5470">
+        <name>15 185/65 формула</name>
+        <vendor>Formula</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e628a7b33ea5c821">
+        <name>15 185/65 хенкук</name>
+        <vendor>Hankook</vendor>
+        <price>4650</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="82042760fe08c76a">
+        <name>15 195/55 страда2</name>
+        <vendor>Strada</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="77d22c3bea5dddd6">
+        <name>15 195/60 фортуна</name>
+        <vendor>Fortuna</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a8060c20bbbb14b2">
+        <name>15 195/65 Сайлун</name>
+        <vendor>Sailun</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="9716003487a0351a">
+        <name>15 195/65 барс</name>
+        <vendor>Барс</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="66be623a99e3f2b2">
+        <name>15 195/65 кама</name>
+        <vendor>Кама</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="03ba6a927b549dcb">
+        <name>15 195/65 матадор</name>
+        <vendor>Matador</vendor>
+        <price>4200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="ad46dc5f5b65a6ad">
+        <name>15 195/65 повертрэк</name>
+        <vendor>Powertrac</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="96a2c4a73be6a46c">
+        <name>15 195/65 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="939654ffa36976cf">
+        <name>15 195/65 триангл</name>
+        <vendor>Triangle</vendor>
+        <price>4250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="887bfe25fe8a611b">
+        <name>15 195/65 фортуна</name>
+        <vendor>Fortuna</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="2e02fa81bc6da6bd">
+        <name>15 205/70 Виатти v237</name>
+        <vendor>Viatti</vendor>
+        <price>5150</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="09f97a81cdb64a00">
+        <name>15 205/70 кама</name>
+        <vendor>Кама</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a3c996daca52489f">
+        <name>15 205/70 роадкруза 1100</name>
+        <vendor>Roadcruza</vendor>
+        <price>7000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="8b70104a7e3b4ea4">
+        <name>15 205/70 роадкруза 7000</name>
+        <vendor>Roadcruza</vendor>
+        <price>7250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="729d3dd36463a5b7">
+        <name>16 205/55 sx3</name>
+        <vendor>SX3</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b9dd651ce46fef0a">
+        <name>16 205/55 Лауфен</name>
+        <vendor>Laufenn</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="8e9701d639d34ed6">
+        <name>16 205/55 Пирелли п7</name>
+        <vendor>Pirelli</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b80dba02d4ebe48e">
+        <name>16 205/55 Хенкук</name>
+        <vendor>Hankook</vendor>
+        <price>5500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="832d783771b56731">
+        <name>16 205/55 барс</name>
+        <vendor>Барс</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="f49b7e5ccbbebeb8">
+        <name>16 205/55 сайлун 2</name>
+        <vendor>Sailun</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e23f9c649d271bfc">
+        <name>16 205/55 страда2</name>
+        <vendor>Strada</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e1cb06a049040746">
+        <name>16 205/55 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="efa2330e441d1c22">
+        <name>16 205/55 триангл 202</name>
+        <vendor>Triangle</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="b92520e38b2872a1">
+        <name>16 205/55 триангл 307</name>
+        <vendor>Triangle</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="60d0259b61cef63f">
+        <name>16 205/55 формула</name>
+        <vendor>Formula</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="70a4d7d9ab7a506a">
+        <name>16 205/55 фортуна</name>
+        <vendor>Fortuna</vendor>
+        <price>3750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="a98ca9776ef6a13a">
+        <name>16 205/60 Барс</name>
+        <vendor>Барс</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="0618f1dc6ac3a6b2">
+        <name>16 205/60 Сайлун</name>
+        <vendor>Sailun</vendor>
+        <price>4800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="30291e81d47e0f40">
+        <name>16 205/60 екогама es32</name>
+        <vendor>Yokohama</vendor>
+        <price>6900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="881993ca63638e38">
+        <name>16 205/60 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="89c558be303a3e39">
+        <name>16 205/60 триангл 307</name>
+        <vendor>Triangle</vendor>
+        <price>4800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="da9569b3b92c985d">
+        <name>16 215/65 RoadX</name>
+        <vendor>RoadX</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e376d8e1f22b2f9c">
+        <name>16 215/65 Пирелли скорпион</name>
+        <vendor>Pirelli</vendor>
+        <price>7750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="23d2c7303a584f92">
+        <name>16 215/65 барс</name>
+        <vendor>Барс</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="7242073eca1aba46">
+        <name>16 215/65 виатти А/Т v-237</name>
+        <vendor>Viatti</vendor>
+        <price>5250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="972f842813815e73">
+        <name>16 215/65 екогама a/t g015</name>
+        <vendor>Yokohama</vendor>
+        <price>9250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="80736daecd827ced">
+        <name>16 215/65 лауфен</name>
+        <vendor>Laufenn</vendor>
+        <price>5850</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="e61ace7f52f1f0d8">
+        <name>16 215/65 максис</name>
+        <vendor>Maxxis</vendor>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="059df5b095a02739">
+        <name>16 215/65 трекмакс</name>
+        <vendor>Трекмакс</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c43bb4c652da6a2f">
+        <name>16 215/65 хенкук</name>
+        <vendor>Hankook</vendor>
+        <price>7500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="107d7bf778da6499">
+        <name>16С 185/75 Кама евро 131</name>
+        <vendor>Кама</vendor>
+        <price>5250</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="96735d419db6f363">
+        <name>16С 185/75 повертрэк</name>
+        <vendor>Powertrac</vendor>
+        <price>4750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="acbab554f3e9e2fd">
+        <name>17 205/50 роадХ</name>
+        <vendor>RoadX</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="c4cd19cbd3bb4f28">
+        <name>17 225/65 барс</name>
+        <vendor>Барс</vendor>
+        <price>5750</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+      <offer id="3affa1bf7a7d71ef">
+        <name>17 225/65 роадХ</name>
+        <vendor>RoadX</vendor>
+        <price>6000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
